@@ -1,0 +1,15 @@
+G00331787 - Richard Cooke - G00331787@gmit.ie
+
+Welcome to the wiki for my Angular Application from Semester 1, Data Representation and Querying.
+
+This application is run using Angular, Node, Express and Mongoose technologies.
+
+The application allows a user to review any destinations they've traveled to around the world or add in any planned future trips to other destinations.
+
+The user is presented with 4 initial options. To look at a list of previously entered reviews on destinations, to add a new review themselves, to view a list of all destinations that they plan to travel to or to add a new upcoming destination themselves. 
+
+When adding a new review the user is prompted with 4 fields to enter, the Country of destination, the city of destination, a review of the destination and a numerical rating from 1 to 5 of the destination. This information is then stored in a collection on mlabs and can be viewed by switching to the list of reviews option where the information from mlabs has been stored and presented. While viewing the listings for the reviews the user is presented with the option to expand the field to see all of the information that the collection contains and is then presented with a further option to either delete or update the review. If the user decides to press the delete button then the review will be removed from the component listing as well as form the mlab collection. If the user decides to update the review they will be routed to another component where they will be presented with a field similar to the "add" portion of the review with the exception that the fields will already contain the pre-entered information from the yet to be updated review. Once they have made changes they deem needed the user will press the "Update" button and the be re-directed to the listings page again where the new information will now be presented.
+
+The Upcoming destination actions is completed in a similar way but instead of four entry fields it has three, a Country of destination, a city of destination and the year that you intend to travel to the destination. Similarly to the review section this information is sent to a separate collection where it is the pulled down by the listing section of the upcoming destinations and presented to the user. If the user expands the field of view for each upcoming location they will presented with further options, to either delete or update the post. If the user decides to press the delete button then the post will be removed from the listings component and will also be permanently removed from the mlab collection. If the user presses the update button they will be directed to a new component with the same layout as the add upcoming destination component, except that the fields already contain all previously entered information, when they user has made all of the changes they
+
+A consistent colour scheme was applied to the toolbars and the heading for each component of the application with the toolbars being given the "warm" attribute and the the headings given the "accent" attribute.
